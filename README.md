@@ -8,7 +8,14 @@ A premium, full-stack Task Management application built with Next.js, Node.js, a
 ## Overview
 TaskFlow is designed to streamline your productivity with a modern, intuitive interface and a robust backend. Whether you're managing personal projects or collaborating with a team, TaskFlow provides the tools you need to stay organized and efficient.
 
+### Landing Page
+![Landing Page](github_assets/landing.png)
+
+### Dashboard Preview
 ![Dashboard Preview](github_assets/preview.png)
+
+### Authentication
+![Registration](github_assets/register.png)
 
 ## Features ✨
 - **Dynamic Kanban Board**: Organise tasks visually with drag-and-drop functionality.
