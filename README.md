@@ -11,11 +11,20 @@ TaskFlow is designed to streamline your productivity with a modern, intuitive in
 ### Landing Page
 ![Landing Page](github_assets/landing.png)
 
-### Dashboard Preview
-![Dashboard Preview](github_assets/preview.png)
-
 ### Authentication
-![Registration](github_assets/register.png)
+![Authentication](github_assets/auth.png)
+
+### Internal Dashboard
+![Dashboard](github_assets/dashboard.png)
+
+### Task Management
+![Tasks](github_assets/dashboard_tasks.png)
+
+### Calendar View
+![Calendar](github_assets/dashboard_calendar.png)
+
+### User Settings
+![Settings](github_assets/dashboard_settings.png)
 
 ## Features ✨
 - **Dynamic Kanban Board**: Organise tasks visually with drag-and-drop functionality.
