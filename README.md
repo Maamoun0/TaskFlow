@@ -14,16 +14,16 @@ TaskFlow is designed to streamline your productivity with a modern, intuitive in
 
 - **Intuitive Dashboard**: A clean and modern dashboard to manage all your tasks at a glance.
 - - **Real-time Updates**: Experience seamless, real-time task management powered by a robust backend.
-  - - **Smart Scheduling**: Organize your tasks with a calendar view and automated reminders.
+  - - **Advanced Scheduling**: Organize your tasks with a calendar view and custom reminders.
     - - **Collaborative Workspaces**: Share projects and collaborate with team members in real-time.
      
       - ---
 
       ## Tech Stack
 
-      - **Frontend**: Next.js 14, Tailwind CSS, Framer Motion.
-      - - **Backend**: Node.js, Prisma, PostgreSQL.
-        - - **Authentication**: NextAuth.js.
+      - **Frontend**: Next.js, Tailwind CSS
+      - - **Backend**: Node.js, Express, Prisma
+        - - **Database**: PostgreSQL
          
           - ---
           Created by Ahmed Maamoun
